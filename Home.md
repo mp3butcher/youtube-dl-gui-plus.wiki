@@ -9,7 +9,7 @@ This wiki contains documentation and help pages for youtube-dl-gui.
 [Errors](https://github.com/jely2002/youtube-dl-gui/wiki/Errors)
 
 # Tutorials
-
+[First time scanner setup](https://github.com/jely2002/youtube-dl-gui/wiki/First-time-scanner-activation)
 [Private videos & playlists](https://github.com/jely2002/youtube-dl-gui/wiki/Tutorial:-Private-videos-&-playlists)
 
 # Additional info
