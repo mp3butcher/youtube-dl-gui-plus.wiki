@@ -12,7 +12,7 @@ Set it up proxyhost=localhost,port=15930,type=socks5
 (Note you can change proxy type adding [mode](https://docs.mitmproxy.org/stable/concepts-options/#mode) option to mitm arguments in settings)
 
 You can next download certificates in various formats according the plateform you choose
-![Screenshot from 2025-01-10 16-56-54](https://github.com/user-attachments/assets/fcb5713d-c978-45b1-a71d-5038acf487f2)
+![Screenshot_20240511_160953](https://github.com/user-attachments/assets/73c8730d-818d-425b-930e-dfe709aab85a)
 
 Depending on your plateform, you can then follow mitm instructions to set certificate as root authority on your system.
 However, I recommend to restrain the installation of a certificate to the browser.
