@@ -7,9 +7,12 @@ To download certificate, you'll need to use the proxy connection
 
 For this, I recommend to use a browser proxy switcher extension such as [this extension](https://chromewebstore.google.com/detail/proxy-switcher/iejkjpdckomcjdhmkemlfdapjodcpgih?hl=fr) to easily enable/disable proxy usage while browsing 
 
-Set it up proxyhost=localhost,port=15930,type=socks5
+Set proxy extension up : 
+- host=localhost
+- port=15930
+- type=socks5
 
-Note you can change mitmproxy arguments (cf [mitmproxy options](https://docs.mitmproxy.org/stable/concepts-options/#mode)) in settings.
+Note that you can change mitmproxy port and arguments (cf [mitmproxy options](https://docs.mitmproxy.org/stable/concepts-options/#mode)) in settings.
 
 You can next download certificates in various formats according the plateform you choose
 ![Screenshot_20240511_160953](https://github.com/user-attachments/assets/73c8730d-818d-425b-930e-dfe709aab85a)
