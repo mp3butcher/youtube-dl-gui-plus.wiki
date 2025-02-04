@@ -19,6 +19,6 @@ You can next download certificates in various formats according the plateform yo
 
 Depending on your plateform, you can then follow mitm instructions to set certificate as root authority on your system.
 However, I recommend to restrain the installation of a certificate to the browser.
-For example, under windows on firefox there's a settings to install your own certificates.
+For example, under windows on firefox there's a settings to install your own certificates ([external link](https://docs.redhat.com/fr/documentation/red_hat_enterprise_linux/9/html/configuring_authentication_and_authorization_in_rhel/proc_importing-personal-certificate-for-authentication-in-firefox_assembly_configuring-applications-for-a-single-sign-on#proc_importing-personal-certificate-for-authentication-in-firefox_assembly_configuring-applications-for-a-single-sign-on)).
 
 If certificate installation worked you'll be able to browse internet through the proxy as usual.
